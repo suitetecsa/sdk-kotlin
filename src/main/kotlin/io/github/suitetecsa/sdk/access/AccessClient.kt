@@ -102,7 +102,7 @@ class AccessClient private constructor(
      * @return la sesión de datos de la conexión
      * @throws NautaAttributeException si hay error obteniendo atributos
      * @throws NautaException si hay error de conexión
-     * @throws LoadInfoException sí hay error cargando información
+     * @throws LoadInfoException si hay error cargando información
      * @throws LoginException si falla el login
      */
     @Contract("_, _ -> new")
@@ -145,9 +145,6 @@ class AccessClient private constructor(
         if (!isConnected) {
             throw logoutExceptionHandler.handleException("Fail to disconnect", listOf("You are not connected"))
         }
-
-        val communicator = PortalCommunicator.Builder().build()
-        val scraper = ConnectionInfoParser.Builder().build()
 
         val route = AccessRoute.Disconnect(
             username = dataSession.username,
