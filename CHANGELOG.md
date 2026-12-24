@@ -17,6 +17,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - add generate_changelog [`970c0bd`](https://github.com/suitetecsa/sdk-kotlin/commit/970c0bd)
 
 ### Documentation
+- :robot: changelog file generated [`5329fad`](https://github.com/suitetecsa/sdk-kotlin/commit/5329fad)
 - :robot: changelog file generated [`bd9ef17`](https://github.com/suitetecsa/sdk-kotlin/commit/bd9ef17)
 - :robot: changelog file generated [`8dc5c31`](https://github.com/suitetecsa/sdk-kotlin/commit/8dc5c31)
 - :robot: changelog file generated [`f2ccdf8`](https://github.com/suitetecsa/sdk-kotlin/commit/f2ccdf8)
@@ -160,6 +161,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - declare JSpecify dependency explicitly [`956ee00`](https://github.com/suitetecsa/sdk-kotlin/commit/956ee00)
 
 ### Chore
+- update dependency org.mockito:mockito-core to v5.25.0 [`2870cbc`](https://github.com/suitetecsa/sdk-kotlin/commit/2870cbc)
+- update dependency com.squareup.okhttp3:mockwebserver to v5.5.1 [`6407ec3`](https://github.com/suitetecsa/sdk-kotlin/commit/6407ec3)
 - update dependency org.jsoup:jsoup to v1.24.1 [`13d3397`](https://github.com/suitetecsa/sdk-kotlin/commit/13d3397)
 - update dependency com.google.code.gson:gson to v2.15.0 [`5afd011`](https://github.com/suitetecsa/sdk-kotlin/commit/5afd011)
 - update dependency io.mockk:mockk to v1.14.13 [`0e67447`](https://github.com/suitetecsa/sdk-kotlin/commit/0e67447)
@@ -334,6 +337,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - update Moshi imports in Services.kt [`fa17ed9`](https://github.com/suitetecsa/sdk-kotlin/commit/fa17ed9)
 
 ### Other
+- Merge pull request #235 from suitetecsa/renovate/mockito.core [`8c27c79`](https://github.com/suitetecsa/sdk-kotlin/commit/8c27c79)
+- Merge pull request #234 from suitetecsa/renovate/mockwebserver [`832f422`](https://github.com/suitetecsa/sdk-kotlin/commit/832f422)
 - Merge pull request #233 from suitetecsa/fix/jspecify-jsoup-kotlin-interop [`c6a1481`](https://github.com/suitetecsa/sdk-kotlin/commit/c6a1481)
 - Merge pull request #229 from suitetecsa/renovate/jsoup [`55c4d70`](https://github.com/suitetecsa/sdk-kotlin/commit/55c4d70)
 - Merge pull request #231 from suitetecsa/renovate/mockk [`174c0f3`](https://github.com/suitetecsa/sdk-kotlin/commit/174c0f3)
