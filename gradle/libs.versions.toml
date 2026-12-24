@@ -1,6 +1,7 @@
 [versions]
 detekt = "1.23.8"
 jsoup = "1.24.1"
+jspecify = "1.0.1"
 gson = "2.15.0"
 mockito-core = "5.23.0"
 mockito-kotlin = "6.3.0"
@@ -19,6 +20,7 @@ bcprov-jdk15on = "1.70"
 
 [libraries]
 jsoup = { group = "org.jsoup", name = "jsoup", version.ref = "jsoup" }
+jspecify = { group = "org.jspecify", name = "jspecify", version.ref = "jspecify" }
 gson = { group = "com.google.code.gson", name = "gson", version.ref = "gson" }
 mockito-core = { group = "org.mockito", name = "mockito-core", version.ref = "mockito-core" }
 mockito-kotlin = { group = "org.mockito.kotlin", name = "mockito-kotlin", version.ref = "mockito-kotlin" }
@@ -45,4 +47,3 @@ sonatype-central-upload = { id = "cl.franciscosolis.sonatype-central-upload", ve
 devtools-ksp = { id = "com.google.devtools.ksp", version.ref = "devtools-ksp" }
 
 [bundles]
-
