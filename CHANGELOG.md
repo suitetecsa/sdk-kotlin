@@ -17,6 +17,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - add generate_changelog [`970c0bd`](https://github.com/suitetecsa/sdk-kotlin/commit/970c0bd)
 
 ### Documentation
+- :robot: changelog file generated [`bd9ef17`](https://github.com/suitetecsa/sdk-kotlin/commit/bd9ef17)
 - :robot: changelog file generated [`8dc5c31`](https://github.com/suitetecsa/sdk-kotlin/commit/8dc5c31)
 - :robot: changelog file generated [`f2ccdf8`](https://github.com/suitetecsa/sdk-kotlin/commit/f2ccdf8)
 - :robot: changelog file generated [`77c733c`](https://github.com/suitetecsa/sdk-kotlin/commit/77c733c)
@@ -152,6 +153,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - :robot: changelog file generated [`3834085`](https://github.com/suitetecsa/sdk-kotlin/commit/3834085)
 - :robot: changelog file generated [`f40b4d7`](https://github.com/suitetecsa/sdk-kotlin/commit/f40b4d7)
 - :robot: changelog file generated [`bb691bd`](https://github.com/suitetecsa/sdk-kotlin/commit/bb691bd)
+
+### Build
+- add JSpecify to compile classpath [`6ef7920`](https://github.com/suitetecsa/sdk-kotlin/commit/6ef7920)
+- add JSpecify to compile classpath [`0a744b7`](https://github.com/suitetecsa/sdk-kotlin/commit/0a744b7)
+- declare JSpecify dependency explicitly [`956ee00`](https://github.com/suitetecsa/sdk-kotlin/commit/956ee00)
 
 ### Chore
 - update dependency org.jsoup:jsoup to v1.24.1 [`13d3397`](https://github.com/suitetecsa/sdk-kotlin/commit/13d3397)
@@ -328,6 +334,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - update Moshi imports in Services.kt [`fa17ed9`](https://github.com/suitetecsa/sdk-kotlin/commit/fa17ed9)
 
 ### Other
+- Merge pull request #233 from suitetecsa/fix/jspecify-jsoup-kotlin-interop [`c6a1481`](https://github.com/suitetecsa/sdk-kotlin/commit/c6a1481)
 - Merge pull request #229 from suitetecsa/renovate/jsoup [`55c4d70`](https://github.com/suitetecsa/sdk-kotlin/commit/55c4d70)
 - Merge pull request #231 from suitetecsa/renovate/mockk [`174c0f3`](https://github.com/suitetecsa/sdk-kotlin/commit/174c0f3)
 - Merge pull request #232 from suitetecsa/renovate/gson [`85093aa`](https://github.com/suitetecsa/sdk-kotlin/commit/85093aa)
