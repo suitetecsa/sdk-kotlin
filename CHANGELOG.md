@@ -17,6 +17,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - add generate_changelog [`970c0bd`](https://github.com/suitetecsa/sdk-kotlin/commit/970c0bd)
 
 ### Documentation
+- :robot: changelog file generated [`fd453f3`](https://github.com/suitetecsa/sdk-kotlin/commit/fd453f3)
 - :robot: changelog file generated [`9561dba`](https://github.com/suitetecsa/sdk-kotlin/commit/9561dba)
 - :robot: changelog file generated [`211269a`](https://github.com/suitetecsa/sdk-kotlin/commit/211269a)
 - :robot: changelog file generated [`9190136`](https://github.com/suitetecsa/sdk-kotlin/commit/9190136)
@@ -150,6 +151,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - :robot: changelog file generated [`bb691bd`](https://github.com/suitetecsa/sdk-kotlin/commit/bb691bd)
 
 ### Chore
+- align Kotlin serialization plugin with Kotlin 2.5.0 [`471ddf6`](https://github.com/suitetecsa/sdk-kotlin/commit/471ddf6)
+- update plugin org.jetbrains.kotlin.jvm to v2.5.0 [`6a27b64`](https://github.com/suitetecsa/sdk-kotlin/commit/6a27b64)
 - update plugin org.jetbrains.kotlin.plugin.serialization to v2.4.0 [`e463d01`](https://github.com/suitetecsa/sdk-kotlin/commit/e463d01)
 - update mockwebserver to v5.4.0 [`c316be6`](https://github.com/suitetecsa/sdk-kotlin/commit/c316be6)
 - update gradle/actions action to v6.2.0 [`1ecee96`](https://github.com/suitetecsa/sdk-kotlin/commit/1ecee96)
@@ -319,6 +322,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - update Moshi imports in Services.kt [`fa17ed9`](https://github.com/suitetecsa/sdk-kotlin/commit/fa17ed9)
 
 ### Other
+- Merge pull request #210 from suitetecsa/renovate/org.jetbrains.kotlin.jvm-2.x [`cca036b`](https://github.com/suitetecsa/sdk-kotlin/commit/cca036b)
 - Merge pull request #211 from suitetecsa/renovate/org.jetbrains.kotlin.plugin.serialization-2.x [`ffd2eb7`](https://github.com/suitetecsa/sdk-kotlin/commit/ffd2eb7)
 - Merge pull request #220 from suitetecsa/renovate/mockwebserver [`5ef87dc`](https://github.com/suitetecsa/sdk-kotlin/commit/5ef87dc)
 - Merge pull request #219 from suitetecsa/renovate/gradle-actions-6.x [`720cfa7`](https://github.com/suitetecsa/sdk-kotlin/commit/720cfa7)
