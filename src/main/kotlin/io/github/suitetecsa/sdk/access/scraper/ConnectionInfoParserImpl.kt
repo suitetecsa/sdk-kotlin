@@ -33,7 +33,7 @@ internal class ConnectionInfoParserImpl : ConnectionInfoParser {
         val info: MutableMap<String, String> = HashMap()
         val valueElements = htmlParsed.select("#sessioninfo > tbody > tr > :not(td.key)")
 
-        val size = min(keys.size.toDouble(), valueElements.size.toDouble()).toInt()
+        val size = min(keys.size, valueElements.size)
 
         for (index in 0 until size) {
             val element = valueElements[index]
@@ -53,11 +53,14 @@ internal class ConnectionInfoParserImpl : ConnectionInfoParser {
     private fun parseLastConnectionsTable(htmlParsed: Document, keys: List<String>): List<LastConnection> {
         val lastConnections: MutableList<LastConnection> = ArrayList()
         val connectionRows = htmlParsed.select("#sesiontraza > tbody > tr")
+        val expectedValueCount = keys.size - NOT_LAST_CONNECTION_KEYS
 
         for (row in connectionRows) {
             val connectionValues = row.select("td")
-            val connectionMap: MutableMap<String, String> = HashMap()
+            // Ignora filas incompletas o malformadas en lugar de acceder fuera de sus límites.
+            if (connectionValues.size < expectedValueCount) continue
 
+            val connectionMap: MutableMap<String, String> = HashMap()
             for (index in NOT_LAST_CONNECTION_KEYS until keys.size) {
                 val element = connectionValues[index - NOT_LAST_CONNECTION_KEYS]
                 connectionMap[keys[index]] = element.text().trim { it <= ' ' }
