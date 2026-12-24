@@ -24,6 +24,7 @@ dependencies {
     testImplementation(kotlin("test"))
 
     implementation(libs.jsoup)
+    implementation(libs.jspecify)
     implementation(libs.gson)
     implementation(libs.rx.java)
 
@@ -73,6 +74,7 @@ kotlin {
 
 publishing {
     // Configure el paquete de salida publicado, un proyecto puede tener múltiples salidas, pero solo una es
+    // publications {
     publications {
         create<MavenPublication>("maven") {
             from(components["java"])
@@ -97,7 +99,7 @@ publishing {
                 scm {
                     url.set("http://github.com/suitetecsa/sdk-kotlin/tree/master")
                     connection.set("scm:git:git://github.com/suitetecsa/sdk-kotlin.git")
-                    developerConnection.set("scm:git:ssh://github.com/suitetecsa/sdk-kotlin.git")
+                    developerConnection.set("scm:git:ssh://git@github.com/suitetecsa/sdk-kotlin.git")
                 }
             }
         }
@@ -139,10 +141,9 @@ tasks.withType<Detekt>().configureEach {
         html.required.set(true)
         // checkstyle like format mainly for integrations like Jenkins
         xml.required.set(true)
-        // similar to the console output, contains issue signature to manually edit baseline files
+        // similar to the console output, contains issue signature to manually edit the baseline files
         txt.required.set(true)
-        // standardized SARIF format (https://sarifweb.azurewebsites.net/) to support integrations
-        // with GitHub Code Scanning
+        // standardized SARIF format (https://sarifweb.azurewebsites.net/) to support integrations with GitHub Code Scanning
         sarif.required.set(true)
         // simple Markdown format
         md.required.set(true)
