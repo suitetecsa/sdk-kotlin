@@ -17,6 +17,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - add generate_changelog [`970c0bd`](https://github.com/suitetecsa/sdk-kotlin/commit/970c0bd)
 
 ### Documentation
+- :robot: changelog file generated [`8dc5c31`](https://github.com/suitetecsa/sdk-kotlin/commit/8dc5c31)
 - :robot: changelog file generated [`f2ccdf8`](https://github.com/suitetecsa/sdk-kotlin/commit/f2ccdf8)
 - :robot: changelog file generated [`77c733c`](https://github.com/suitetecsa/sdk-kotlin/commit/77c733c)
 - :robot: changelog file generated [`fd453f3`](https://github.com/suitetecsa/sdk-kotlin/commit/fd453f3)
@@ -153,6 +154,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - :robot: changelog file generated [`bb691bd`](https://github.com/suitetecsa/sdk-kotlin/commit/bb691bd)
 
 ### Chore
+- update dependency org.jsoup:jsoup to v1.24.1 [`13d3397`](https://github.com/suitetecsa/sdk-kotlin/commit/13d3397)
 - update dependency com.google.code.gson:gson to v2.15.0 [`5afd011`](https://github.com/suitetecsa/sdk-kotlin/commit/5afd011)
 - update dependency io.mockk:mockk to v1.14.13 [`0e67447`](https://github.com/suitetecsa/sdk-kotlin/commit/0e67447)
 - align Kotlin serialization plugin with Kotlin 2.5.0 [`471ddf6`](https://github.com/suitetecsa/sdk-kotlin/commit/471ddf6)
@@ -326,6 +328,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - update Moshi imports in Services.kt [`fa17ed9`](https://github.com/suitetecsa/sdk-kotlin/commit/fa17ed9)
 
 ### Other
+- Merge pull request #229 from suitetecsa/renovate/jsoup [`55c4d70`](https://github.com/suitetecsa/sdk-kotlin/commit/55c4d70)
 - Merge pull request #231 from suitetecsa/renovate/mockk [`174c0f3`](https://github.com/suitetecsa/sdk-kotlin/commit/174c0f3)
 - Merge pull request #232 from suitetecsa/renovate/gson [`85093aa`](https://github.com/suitetecsa/sdk-kotlin/commit/85093aa)
 - Merge pull request #210 from suitetecsa/renovate/org.jetbrains.kotlin.jvm-2.x [`cca036b`](https://github.com/suitetecsa/sdk-kotlin/commit/cca036b)
