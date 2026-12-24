@@ -24,6 +24,7 @@ dependencies {
     testImplementation(kotlin("test"))
 
     implementation(libs.jsoup)
+    implementation(libs.jspecify)
     implementation(libs.gson)
     implementation(libs.rx.java)
 
