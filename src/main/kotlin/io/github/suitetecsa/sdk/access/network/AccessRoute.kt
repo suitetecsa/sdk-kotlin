@@ -1,6 +1,8 @@
 package io.github.suitetecsa.sdk.access.network
 
 import io.github.suitetecsa.sdk.network.HttpMethod
+import java.net.URLEncoder
+import java.nio.charset.StandardCharsets
 
 sealed class AccessRoute(
     val url: String,
@@ -65,7 +67,13 @@ sealed class AccessRoute(
         val csrfHw: String,
         val attributeUUID: String
     ) : AccessRoute(
-        url = "https://secure.etecsa.net:8443//LoginServlet?" +
-            "username=$username&wlanuserip=$wlanUserIp&CSRFHW=$csrfHw&ATTRIBUTE_UUID=$attributeUUID"
+        url = "https://secure.etecsa.net:8443//LoginServlet?" + listOf(
+            "username" to username,
+            "wlanuserip" to wlanUserIp,
+            "CSRFHW" to csrfHw,
+            "ATTRIBUTE_UUID" to attributeUUID
+        ).joinToString("&") { (key, value) ->
+            "$key=${URLEncoder.encode(value, StandardCharsets.UTF_8)}"
+        }
     )
 }

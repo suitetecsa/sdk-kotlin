@@ -12,20 +12,21 @@ internal class FormParserImpl : FormParser {
     }
 
     override fun parseActionForm(httpResponse: HttpResponse): SimpleEntry<String, Map<String, String>> {
-        return parseForm(getHtml(httpResponse).selectFirst("form[action]"))!!
+        val form = getHtml(httpResponse).selectFirst("form[action]")
+            ?: throw IllegalStateException("The response does not contain a form with an action attribute.")
+        return parseForm(form)
     }
 
     override fun parseLoginForm(httpResponse: HttpResponse): SimpleEntry<String, Map<String, String>> {
-        return parseForm(getHtml(httpResponse).selectFirst("form.form"))!!
+        val form = getHtml(httpResponse).selectFirst("form.form")
+            ?: throw IllegalStateException("The response does not contain the expected login form.")
+        return parseForm(form)
     }
 
-    private fun parseForm(form: Element?): SimpleEntry<String, Map<String, String>>? {
-        if (form != null) {
-            val data = getInputs(form)
-            val url = form.attr("action")
-            return SimpleEntry(url, data)
-        }
-        return null
+    private fun parseForm(form: Element): SimpleEntry<String, Map<String, String>> {
+        val data = getInputs(form)
+        val url = form.attr("action")
+        return SimpleEntry(url, data)
     }
 
     private fun getInputs(form: Element): HashMap<String, String> {
